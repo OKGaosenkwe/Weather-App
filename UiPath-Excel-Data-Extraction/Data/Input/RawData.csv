@@ -1,0 +1,6 @@
+RecordID,Region,Category,Amount,CreatedDate,Status
+R001,North,Hardware,1200.50,2026-03-01,Open
+R002,South,Software,830.00,2026-03-02,Closed
+R003,West,Services,not_a_number,2026-03-05,Pending
+R004,East,Hardware,540.75,invalid_date,Open
+R005,North,Software,999.99,2026-03-06,Closed

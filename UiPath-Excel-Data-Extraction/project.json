@@ -1,0 +1,37 @@
+{
+  "name": "UiPathExcelDataExtractionReporting",
+  "description": "Automated data extraction and reporting using UiPath and Excel.",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.System.Activities": "[24.10.0]",
+    "UiPath.Excel.Activities": "[2.24.0]"
+  },
+  "webServices": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "24.10.0.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "mustRestoreAllDependencies": true,
+    "autoDispose": false,
+    "isPausable": true,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "excludedLoggedData": [],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "supportsRetry": false,
+    "isAttended": true,
+    "isCompiled": false,
+    "privateWorkflows": []
+  },
+  "designOptions": {
+    "projectProfile": "Development",
+    "outputType": "Process",
+    "libraryOptions": {
+      "includeOriginalXaml": false,
+      "privateWorkflows": []
+    }
+  },
+  "expressionLanguage": "VisualBasic"
+}

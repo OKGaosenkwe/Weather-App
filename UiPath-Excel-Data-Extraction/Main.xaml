@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Activity mc:Ignorable="sap sap2010" x:Class="Main"
+ xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities"
+ xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+ xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation"
+ xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Sequence DisplayName="Main - Data Extraction and Reporting">
+    <!--
+      Implement these high-level blocks in UiPath Studio:
+
+      1) Assign input/output paths
+      2) Use Excel Process Scope + Use Excel File (input)
+      3) Read Range -> dtRawData
+      4) For Each Row in dtRawData:
+           - Validate mandatory fields
+           - Convert Amount to Decimal
+           - Route invalid rows to dtExceptions
+           - Add valid rows to dtProcessed
+      5) Use LINQ / Group By to create dtSummaryByRegion, dtSummaryByCategory, dtStatusSummary
+      6) Write dtProcessed, summaries, and exceptions to output Excel files
+      7) Log completion metrics
+    -->
+  </Sequence>
+</Activity>
